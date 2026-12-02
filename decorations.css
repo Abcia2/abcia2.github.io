@@ -1,12 +1,3 @@
-/* ============================================
-     Decorazioni pure — nessuna logica di layout qui,
-     solo stelline sparse. Pattern "frame di ancoraggio":
-     ogni gruppo di decorazioni è nestato dentro un
-     contenitore che ha lo stesso max-width dell'elemento
-     che deve decorare (qui: .hero_panel stesso, che ha
-     già position:relative + max-width: var(--panel-max-width)).
-     ============================================ */
-
 .hero_deco {
     position: absolute;
     display: block;

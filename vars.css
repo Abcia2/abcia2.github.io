@@ -1,10 +1,4 @@
 :root {
-    /* ============================================
-         Palette "Nightsky Sparkle" — palette Abcia2
-         Struttura come vars.css di Gacha Story: ogni
-         colore = primary / border / shadow / text.
-         ============================================ */
-
     --violet_primary: #C9BFE3;
     --violet_border: #8F7CC2;
     --violet_shadow: #4E3594;
@@ -35,13 +29,6 @@
     --white_shadow: #4F4F4F;
     --white_text: #202020;
 
-    /* --------------------------------------------
-         Colori presi direttamente dal sito di reference
-         (Gacha Story), usati SOLO per le card dei giochi
-         veri, cosi' ogni gioco tiene il colore della sua
-         lineup invece del brand personale di Abcia2.
-         -------------------------------------------- */
-
     --green_primary: #AEEE77;
     --green_border: #67A334;
     --green_shadow: #4D7A27;
@@ -60,7 +47,7 @@
     --footer_primary_: #100016;
     --footer_text: #C9BFE3;
 
-    /* dimensioni layout, uguali a tutta la lineup */
+    
     --panel-max-width: 900px;
     --divider_width: 1300px;
 

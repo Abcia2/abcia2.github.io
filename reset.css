@@ -138,6 +138,5 @@ table {
 }
 
 html {
-    /* le decorazioni sbordano volutamente dai pannelli: evita la scrollbar orizzontale */
     overflow-x: hidden;
 }

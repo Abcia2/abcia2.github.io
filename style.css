@@ -277,8 +277,6 @@ section {
     --card_text: var(--white_primary);
 }
 
-/* varianti prese dal sito di reference: solo per i giochi veri,
-   cosi' ogni card tiene il colore della sua lineup */
 .game_card_green {
     --card_border: var(--green_border);
     --card_shadow: var(--green_shadow);
